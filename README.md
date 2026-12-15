@@ -1,6 +1,17 @@
+# Horizon Hospital · Emergency department flow
+
+The SQL analysis follows waiting times, referrals and admissions. Compare patient volumes alongside waiting times by department. A change in case mix can affect the average even when processes stay the same.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
+
+## Project files
+
+- [horizon_hospital.sql](./horizon_hospital.sql)
+- [hospital.png](./hospital.png)
+
 <div align="center">
 
-# Horizon Hospital | Emergency Room Analytics
+## Horizon Hospital | Emergency Room Analytics
 
 <img width="1672" height="941" alt="Horizon Hospital Emergency Room Analytics Banner" src="https://github.com/user-attachments/assets/7875920e-2150-491c-a844-1126bc8db188" />
 
@@ -286,31 +297,3 @@ These are suggested analytical next steps, not verified clinical recommendations
 **Analytical practice:** KPI definition, grouped comparisons, missing-value review and error identification.
 
 ---
-
-## Repository Files
-
-| File | Description |
-|---|---|
-| `horizon_hospital.sql` | Original SQL script with basic, intermediate and window-function questions |
-| `README.md` | Project context, techniques, SQL examples, technical review and recommended validation |
-
-To reproduce the full results, the source table schema and example data must also be provided. No Power BI report or live dashboard is established by the supplied script.
-
----
-
-<div align="center">
-
-### About the Analyst
-
-**Khurram Naveed**  
-Data Analyst | SQL Server | Business Intelligence
-
-[![GitHub](https://img.shields.io/badge/GitHub-khurraminsights-181717?style=for-the-badge&logo=github)](https://github.com/khurraminsights)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/khurram-naveed-0083851aa/)
-
-**From healthcare data to clearer operational questions.**
-
-*Independent SQL analytics portfolio project.*
-
-</div>
-
